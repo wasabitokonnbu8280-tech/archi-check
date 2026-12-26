@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>まちと建築のタイプ診断</title>
+
+  <meta property="og:title"
+        content="まちと建築のタイプ診断">
+
+  <meta property="og:description"
+        content="好きのかけらから、自分らしい活動を見つけよう。建築・土木・サークルでの関心をたどる、18問のミニ診断。">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+
+  <style>
+    body {
+      margin: 0;
+      background: #f8f8f3;
+      color: #293e3a;
+      font-family: "Hiragino Sans", sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 100svh;
+      text-align: center;
+    }
+
+    main {
+      padding: 24px;
+    }
+
+    .label {
+      color: #466b5e;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 24px 0;
+    }
+
+    p {
+      color: #687b74;
+      font-size: 14px;
+    }
+
+    .loader {
+      width: 28px;
+      height: 28px;
+      margin: 32px auto;
+      border: 3px solid #dce7de;
+      border-top-color: #466b5e;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    a {
+      color: #466b5e;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="label">ARCHI CIRCLE · DISCOVERY</div>
+
+    <h1>まちと建築のタイプ診断</h1>
+
+    <div class="loader"></div>
+
+    <p>診断ページを読み込んでいます…</p>
+
+    <a id="link"
+       href="https://script.google.com/macros/s/AKfycbwKnhzxhfFUECynTOoEXmMyUH8LzaYMZrckSYwlXcj7druQaCcz1T8o-E5r9F1FNiQU/exec">
+      自動で移動しない場合はこちら
+    </a>
+  </main>
+
+  <script>
+    const link = document.getElementById("link");
+    link.hidden = true;
+
+    setTimeout(() => {
+      window.location.replace(link.href);
+    }, 800);
+
+    setTimeout(() => {
+      link.hidden = false;
+    }, 4000);
+  </script>
+</body>
+</html>
